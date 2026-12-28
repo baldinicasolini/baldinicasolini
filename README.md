@@ -1,6 +1,8 @@
 # BALDINI CASOLINI ASSOCIATI
 
-![BALDINI CASOLINI ASSOCIATI](Logo%20semplice%20piccolo.jpg)
+<p align="center">
+  <img src="Logo%20semplice%20piccolo.jpg" alt="BALDINI CASOLINI ASSOCIATI" width="180">
+</p>
 
 ### Geologia · Ingegneria Civile · Geotecnica · Consulenza Ambientale
 
