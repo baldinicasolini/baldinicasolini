@@ -1,16 +1,29 @@
-## Hi there 👋
+# BALDINI CASOLINI ASSOCIATI
 
-<!--
-**baldinicasolini/baldinicasolini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Integrated Engineering · Geology · Environmental Consulting
 
-Here are some ideas to get you started:
+**An integrated approach to the built environment and natural systems.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+BALDINI CASOLINI ASSOCIATI is an independent professional practice bringing together geological expertise, civil engineering and environmental consulting.
+
+We combine scientific knowledge, technical skills and a multidisciplinary approach to address complex challenges involving land, infrastructure and the built environment.
+
+### Areas of Expertise
+
+- **Geology and Earth Sciences**
+- **Civil and Structural Engineering**
+- **Environmental Consulting**
+- **Territorial Analysis and Technical Studies**
+
+### Our Approach
+
+We believe in technical rigour, scientific reasoning and tailored professional solutions.
+
+Our work is based on the integration of different disciplines, careful analysis and a strong commitment to the quality of every assignment.
+
+---
+
+**BALDINI CASOLINI ASSOCIATI**  
+Santo Stefano di Magra · Italy
+
+[www.baldinicasolini.it](https://www.baldinicasolini.it)
